@@ -1,9 +1,4 @@
 # Proxyfor
-
-[![CI](https://github.com/sigoden/proxyfor/actions/workflows/ci.yaml/badge.svg)](https://github.com/sigoden/proxyfor/actions/workflows/ci.yaml)
-[![Crates](https://img.shields.io/crates/v/proxyfor.svg)](https://crates.io/crates/proxyfor)
-[![Docker Pulls](https://img.shields.io/docker/pulls/sigoden/proxyfor)](https://hub.docker.com/r/sigoden/proxyfor)
-
 A proxy CLI for capturing HTTP(S) & WS(S) Traffic.
 
 ## Features
@@ -133,11 +128,11 @@ By far the easiest way to [install the proxyfor CA certificate](./assets/install
 To do this, start proxyfor and configure your target device with the correct proxy settings.
 Now start a browser on the device, and visit the magic domain [proxyfor.local](http://proxyfor.local).
 
-![proxyfor.local](https://github.com/sigoden/proxyfor/assets/4012553/a5276872-8ab1-4794-9e97-ac7038ca5e4a)
+![proxyfor.local](https://github.com/stackwhiz/proxyfor/assets/4012553/a5276872-8ab1-4794-9e97-ac7038ca5e4a)
 
 ## License
 
-Copyright (c) 2024-∞ proxyfor-developers.
+Copyright (c) 2024-∞ StackWhiz.
 
 Proxyfor is made available under the terms of either the MIT License or the Apache License 2.0, at your option.
 
